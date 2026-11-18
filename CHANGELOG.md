@@ -9,4 +9,7 @@ option, major for a removed or renamed module or a removed option.
 
 ### Added
 
-- Initial release: the `csharp-ghostpack` modules, split from Empire core.
+- Initial release: 6 `csharp-ghostpack` modules, split from Empire core.
+  Library source ships in the pack under `pack/module_source/csharp/`
+  (Certify, Rubeus, Seatbelt, SharpDPAPI, SharpDump, SharpUp), pinned to the commits Empire-Compiler
+  v3.0.0-beta.1 uses, and is compiled against in CI.
