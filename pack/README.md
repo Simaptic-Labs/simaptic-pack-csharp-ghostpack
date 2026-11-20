@@ -8,5 +8,7 @@ GhostPack C# tools (SpecterOps)
 - `csharp_credentials_rubeus`
 - `csharp_credentials_sharpdpapi`
 - `csharp_credentials_sharpdump`
+- `csharp_credentials_forgecert`
+- `csharp_lateral_movement_spoolsample`
 - `csharp_situational_awareness_seatbelt`
 - `csharp_situational_awareness_sharpup`

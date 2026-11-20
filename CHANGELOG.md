@@ -5,6 +5,17 @@ All notable changes to `empire-pack-csharp-ghostpack` are documented here, in th
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [Unreleased]
+
+### Added
+
+- `csharp_credentials_forgecert`: ForgeCert — forge AD certificates from a
+  stolen CA key (GoldenCertificate pattern). Pairs with Certify.
+  Closes https://github.com/BC-SECURITY/Empire-Sponsors/issues/1380
+- `csharp_lateral_movement_spoolsample`: SpoolSample — MS-RPRN PrinterBug
+  coercion for forced authentication (unconstrained delegation abuse).
+  Closes https://github.com/BC-SECURITY/Empire-Sponsors/issues/1398
+
 ## [1.0.1]
 
 ### Fixed

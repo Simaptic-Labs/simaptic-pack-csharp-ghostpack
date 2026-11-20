@@ -54,3 +54,19 @@ sources:
     license: BSD-3-Clause
     path: ''
     repo: https://github.com/GhostPack/SharpUp
+  ForgeCert:
+    author: Lee Christensen and Will Schroeder (GhostPack)
+    commit: 998a0c6bcec430c46aeb1e527e434ce5f66512e1
+    differs: []
+    excluded: []
+    license: BSD-3-Clause
+    path: ''
+    repo: https://github.com/GhostPack/ForgeCert
+  SpoolSample:
+    author: Lee Christensen (GhostPack)
+    commit: 688971e69cbe9240ea84bdd38f732dd9817110f8
+    differs: []
+    excluded: []
+    license: BSD-3-Clause
+    path: ''
+    repo: https://github.com/leechristensen/SpoolSample

@@ -33,4 +33,6 @@ records the author and upstream URL + commit.
 | `pack/module_source/csharp/SharpDPAPI` | [GhostPack/SharpDPAPI](https://github.com/GhostPack/SharpDPAPI) | [`ea8abe4`](https://github.com/GhostPack/SharpDPAPI/tree/ea8abe46f2cf9bd40c2c81b998676256eca705ee) | BSD-3-Clause |
 | `pack/module_source/csharp/SharpDump` | [GhostPack/SharpDump](https://github.com/GhostPack/SharpDump) | [`41cfcf9`](https://github.com/GhostPack/SharpDump/tree/41cfcf9b1abed2da79a93c201cbd38fbbe31684c) | BSD-3-Clause |
 | `pack/module_source/csharp/SharpUp` | [GhostPack/SharpUp](https://github.com/GhostPack/SharpUp) | [`0b3f09f`](https://github.com/GhostPack/SharpUp/tree/0b3f09fd2d6f91251e62ad3702ad309f8ed5c6df) | BSD-3-Clause |
+| `pack/module_source/csharp/ForgeCert` | [GhostPack/ForgeCert](https://github.com/GhostPack/ForgeCert) | [`998a0c6`](https://github.com/GhostPack/ForgeCert/tree/998a0c6bcec430c46aeb1e527e434ce5f66512e1) | BSD-3-Clause |
+| `pack/module_source/csharp/SpoolSample` | [leechristensen/SpoolSample](https://github.com/leechristensen/SpoolSample) | [`688971e`](https://github.com/leechristensen/SpoolSample/tree/688971e69cbe9240ea84bdd38f732dd9817110f8) | BSD-3-Clause |
 <!-- sources:end -->
