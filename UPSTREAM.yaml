@@ -13,7 +13,7 @@ sources:
     - Certify/Interop.CERTENROLLLib.dll
     license: BSD-3-Clause
     path: ''
-    repo: https://github.com/BC-SECURITY/Certify
+    repo: https://github.com/Simaptic-Labs/Certify
   Rubeus:
     author: Will Schroeder (GhostPack)
     commit: 6ce95440c7ff8c6a458d6999d197cab58c66dac7
