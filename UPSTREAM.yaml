@@ -13,7 +13,7 @@ sources:
     - Certify/Interop.CERTENROLLLib.dll
     license: BSD-3-Clause
     path: ''
-    repo: https://github.com/Simaptic-Labs/Certify
+    repo: https://github.com/GhostPack/Certify
   Rubeus:
     author: Will Schroeder (GhostPack)
     commit: 6ce95440c7ff8c6a458d6999d197cab58c66dac7
@@ -66,11 +66,11 @@ references:
     author: gsscoder / commandlineparser contributors
   - location: com/Interop.CERTCLILib.dll
     committed:
-      upstream: Simaptic-Labs/Certify@8818d3b2:Certify/Interop.CERTCLILib.dll
+      upstream: GhostPack/Certify@8818d3b2:Certify/Interop.CERTCLILib.dll
     license: none
     author: Will Schroeder and Lee Christensen (GhostPack) (committed in upstream)
   - location: com/Interop.CERTENROLLLib.dll
     committed:
-      upstream: Simaptic-Labs/Certify@8818d3b2:Certify/Interop.CERTENROLLLib.dll
+      upstream: GhostPack/Certify@8818d3b2:Certify/Interop.CERTENROLLLib.dll
     license: none
     author: Will Schroeder and Lee Christensen (GhostPack) (committed in upstream)

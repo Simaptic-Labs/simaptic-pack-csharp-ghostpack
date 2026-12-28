@@ -15,6 +15,10 @@ option, major for a removed or renamed module or a removed option.
   interop stubs (`Interop.CERTCLILib`, `Interop.CERTENROLLLib`) ship as committed DLLs
   under `pack/module_source/references/com/`, deployed via `Merge` (Roslyn refuses to
   embed their coclasses). Provenance recorded in `UPSTREAM.yaml`.
+- `Certify` provenance now points at the real upstream `GhostPack/Certify`
+  (was a `Simaptic-Labs/Certify` fork URL that does not resolve). The pinned
+  commit `8818d3b2` and both committed CERT COM stubs are present there
+  verbatim; the vendored source is unchanged.
 
 ## [1.0.1]
 
