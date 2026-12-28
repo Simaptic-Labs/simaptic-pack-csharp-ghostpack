@@ -10,7 +10,7 @@ option, major for a removed or renamed module or a removed option.
 ### Fixed
 
 - `Certify` now declares its own third-party references, so it compiles self-contained
-  against the current engine (which no longer bundles them). Pinned as sha256-verified
+  against the current engine (which no longer bundles them). Pinned as
   NuGet references: `BouncyCastle@1.8.9` and `CommandLineParser@2.9.1`. The two CERT COM
   interop stubs (`Interop.CERTCLILib`, `Interop.CERTENROLLLib`) ship as committed DLLs
   under `pack/module_source/references/com/`, deployed via `Merge` (Roslyn refuses to
