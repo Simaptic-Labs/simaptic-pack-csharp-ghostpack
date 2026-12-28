@@ -33,4 +33,13 @@ records the author and upstream URL + commit.
 | `pack/module_source/csharp/SharpDPAPI` | [GhostPack/SharpDPAPI](https://github.com/GhostPack/SharpDPAPI) | [`ea8abe4`](https://github.com/GhostPack/SharpDPAPI/tree/ea8abe46f2cf9bd40c2c81b998676256eca705ee) | BSD-3-Clause |
 | `pack/module_source/csharp/SharpDump` | [GhostPack/SharpDump](https://github.com/GhostPack/SharpDump) | [`41cfcf9`](https://github.com/GhostPack/SharpDump/tree/41cfcf9b1abed2da79a93c201cbd38fbbe31684c) | BSD-3-Clause |
 | `pack/module_source/csharp/SharpUp` | [GhostPack/SharpUp](https://github.com/GhostPack/SharpUp) | [`0b3f09f`](https://github.com/GhostPack/SharpUp/tree/0b3f09fd2d6f91251e62ad3702ad309f8ed5c6df) | BSD-3-Clause |
+
+### Reference assemblies
+
+| Assembly | Source | License | Author |
+|---|---|---|---|
+| `com/Interop.CERTCLILib.dll` | upstream `Simaptic-Labs/Certify@8818d3b2:Certify/Interop.CERTCLILib.dll` | none | Will Schroeder and Lee Christensen (GhostPack) (committed in upstream) |
+| `com/Interop.CERTENROLLLib.dll` | upstream `Simaptic-Labs/Certify@8818d3b2:Certify/Interop.CERTENROLLLib.dll` | none | Will Schroeder and Lee Christensen (GhostPack) (committed in upstream) |
+| `nuget/BouncyCastle/1.8.9/BouncyCastle.Crypto.dll` | NuGet `BouncyCastle@1.8.9` | MIT | Legion of the Bouncy Castle |
+| `nuget/CommandLineParser/2.9.1/CommandLine.dll` | NuGet `CommandLineParser@2.9.1` | MIT | gsscoder / commandlineparser contributors |
 <!-- sources:end -->

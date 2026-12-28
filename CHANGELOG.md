@@ -5,6 +5,17 @@ All notable changes to `simaptic-pack-csharp-ghostpack` are documented here, in 
 [semver](https://semver.org): patch for a module fix, minor for a new module or
 option, major for a removed or renamed module or a removed option.
 
+## [1.0.2]
+
+### Fixed
+
+- `Certify` now declares its own third-party references, so it compiles self-contained
+  against the current engine (which no longer bundles them). Pinned as sha256-verified
+  NuGet references: `BouncyCastle@1.8.9` and `CommandLineParser@2.9.1`. The two CERT COM
+  interop stubs (`Interop.CERTCLILib`, `Interop.CERTENROLLLib`) ship as committed DLLs
+  under `pack/module_source/references/com/`, deployed via `Merge` (Roslyn refuses to
+  embed their coclasses). Provenance recorded in `UPSTREAM.yaml`.
+
 ## [1.0.1]
 
 ### Fixed

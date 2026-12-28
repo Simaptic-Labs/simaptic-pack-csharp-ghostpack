@@ -54,3 +54,23 @@ sources:
     license: BSD-3-Clause
     path: ''
     repo: https://github.com/GhostPack/SharpUp
+
+references:
+  - location: nuget/BouncyCastle/1.8.9/BouncyCastle.Crypto.dll
+    nuget: BouncyCastle@1.8.9
+    license: MIT
+    author: Legion of the Bouncy Castle
+  - location: nuget/CommandLineParser/2.9.1/CommandLine.dll
+    nuget: CommandLineParser@2.9.1
+    license: MIT
+    author: gsscoder / commandlineparser contributors
+  - location: com/Interop.CERTCLILib.dll
+    committed:
+      upstream: Simaptic-Labs/Certify@8818d3b2:Certify/Interop.CERTCLILib.dll
+    license: none
+    author: Will Schroeder and Lee Christensen (GhostPack) (committed in upstream)
+  - location: com/Interop.CERTENROLLLib.dll
+    committed:
+      upstream: Simaptic-Labs/Certify@8818d3b2:Certify/Interop.CERTENROLLLib.dll
+    license: none
+    author: Will Schroeder and Lee Christensen (GhostPack) (committed in upstream)
